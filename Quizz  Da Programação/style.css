@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.quiz {
+    background-color: #ffffff;
+    max-width: 650px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #1a73e8;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #e8f0fe;
+    padding-bottom: 15px;
+}
+
+.pergunta {
+    font-weight: 600;
+    font-size: 1.05rem;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    color: #202124;
+    line-height: 1.5;
+}
+
+.radR {
+    margin-bottom: 12px;
+    cursor: pointer;
+    accent-color: #1a73e8;
+}
+
+.labR {
+    font-size: 0.95rem;
+    cursor: pointer;
+    padding-left: 6px;
+    line-height: 1.4;
+    display: inline-block;
+    vertical-align: middle;
+    width: 92%;
+    margin-bottom: 10px;
+    transition: color 0.2s ease;
+}
+
+.labR:hover {
+    color: #1a73e8;
+}
+
+.botoes-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+#finalizar {
+    width: 100%;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#finalizar:hover {
+    background-color: #1557b0;
+}
+
+#finalizar:active {
+    transform: scale(0.98);
+}
+
+#reiniciar {
+    width: 100%;
+    background-color: #5f6368;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#reiniciar:hover {
+    background-color: #424548;
+}
+
+#reiniciar:active {
+    transform: scale(0.98);
+}
+
+#resultado {
+    margin-top: 25px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+    color: #202124;
+}
+
+#mensagem {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    text-align: center;
+    font-weight: 500;
+    color: #34a853;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+@media (max-width: 480px) {
+    .quiz {
+        padding: 20px;
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+    .pergunta {
+        font-size: 1rem;
+    }
+    .labR {
+        font-size: 0.9rem;
+        width: 88%;
+    }
+}

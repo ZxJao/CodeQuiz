@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 15</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>  
+    <div class="quiz">
+        <h1>Quiz da Programação</h1>
+
+        <p class="pergunta">Qual é a diferença entre uma variável declarada como mútavel (que pode mudar) e uma constante? O que acontece se você tentar alterar o valor de uma constante?</p>
+        <input type="radio" name="r1" class="radR" id="p1A" value="a"> 
+        <label for="p1A" class="labR">(A) Constantes podem ter seu valor alterado a qualquer momento, enquanto variáveis mutáveis causam erro no sistema se mudarem de valor.</label> 
+        <br>
+        <input type="radio" name="r1" class="radR" id="p1B" value="b">
+        <label for="p1B" class="labR">(B) Variáveis mutáveis guardam apenas textos e constantes guardam apenas números inteiros.</label>
+        <br>
+        <input type="radio" name="r1" class="radR" id="p1C" value="c">
+        <label for="p1C" class="labR">(C) Uma variável mutável permite alterar o valor salvo nela durante a execução, enquanto uma constante gera um erro se você tentar mudar seu valor após a criação.</label>
+        <br>
+        <input type="radio" name="r1" class="radR" id="p1D" value="d">
+        <label for="p1D" class="labR">(D) A única diferença é o tamanho que ocupam na memória, mas ambas aceitam mudanças de valores normalmente.</label>
+        
+        <p class="pergunta">Para que serve o operador ELSE IF (ou elif em algumas linguagens) em uma estrutura de decisão? Por que não usar apenas vários blocos IF seguidos?</p>
+        <input type="radio" name="r2" class="radR" id="p2A" value="a">
+        <label for="p2A" class="labR">(A) O ELSE IF serve para criar um novo programa paralelo. Usar vários blocos IF seguidos faz com que apenas o primeiro seja testado e todos os outros sejam ignorados.</label>
+        <br>
+        <input type="radio" name="r2" class="radR" id="p2B" value="b">
+        <label for="p2B" class="labR">(B) O ELSE IF testa uma nova condição apenas se as anteriores forem falsas. Vários IF seguidos testam todas as condições de forma independente, o que pode executar ações indesejadas e gastar mais processamento.</label>
+        <br>
+        <input type="radio" name="r2" class="radR" id="p2C" value="c">
+        <label for="p2C" class="labR">(C) Usar múltiplos blocos IF apaga automaticamente a memória das variáveis testadas anteriormente, enquanto o ELSE IF mantém esses dados salvos.</label>
+        <br>
+        <input type="radio" name="r2" class="radR" id="p2D" value="d">
+        <label for="p2D" class="labR">(D) Não existe diferença real de funcionamento ou lógica. O ELSE IF é apenas uma forma opcional de deixar o código visualmente mais bonito.</label>
+
+        <p class="pergunta">Qual é a diferença básica de funcionamento entre um laço WHILE e um laço FOR? Quando é melhor escolher um em vez do outro?</p>
+        <input type="radio" name="r3" class="radR" id="p3A" value="a">
+        <label for="p3A" class="labR">(A) O FOR é usado quando você já sabe o número exato de repetições (como percorrer uma lista). O WHILE é ideal quando você não sabe quantas vezes o código vai rodar, dependendo de uma condição ser verdadeira.</label>
+        <br>
+        <input type="radio" name="r3" class="radR" id="p3B" value="b">
+        <label for="p3B" class="labR">(B) O laço WHILE roda o código para sempre sem precisar de uma condição de parada, enquanto o FOR obrigatoriamente para após 10 repetições automáticas.</label>
+        <br>
+        <input type="radio" name="r3" class="radR" id="p3C" value="c">
+        <label for="p3C" class="labR">(C) O FOR só funciona dentro de funções matemáticas e o WHILE serve exclusivamente para ler arquivos de texto do computador.</label>
+        <br>
+        <input type="radio" name="r3" class="radR" id="p3D" value="d">
+        <label for="p3D" class="labR">(D) Ambos funcionam exatamente igual em todas as situações, mas o WHILE consome o dobro de energia do processador.</label>
+
+        <p class="pergunta">O que é o escopo de uma variável? Qual é a diferença entre uma variável local (dentro de uma função) e uma variável global?</p>
+        <input type="radio" name="r4" class="radR" id="p4A" value="a">
+        <label for="p4A" class="labR">(A) Variáveis globais só existem dentro da função onde foram criadas, enquanto variáveis locais podem ser lidas por qualquer parte do código.</label> 
+        <br>
+        <input type="radio" name="r4" class="radR" id="p4B" value="b">
+        <label for="p4B" class="labR">(B) Uma variável local só pode ser acessada dentro da função onde foi declarada, enquanto uma variável global fica acessível em todo o programa.</label>
+        <br>
+        <input type="radio" name="r4" class="radR" id="p4C" value="c">
+        <label for="p4C" class="labR">(C) Escopo define a velocidade de execução da variável, sendo as locais muito mais rápidas para processar do que as globais.</label> 
+        <br>
+        <input type="radio" name="r4" class="radR" id="p4D" value="d"> 
+        <label for="p4D" class="labR">(D) Variáveis locais e globais são exatamente iguais, mudando apenas o nome que o programador escolhe dar a elas.</label>
+
+        <p class="pergunta">Para que serve o bloco TRY / CATCH (ou try / except) no código? O que ele evita que aconteça com o seu programa?</p>
+        <input type="radio" name="r5" class="radR" id="p5A" value="a">
+        <label for="p5A" class="labR">(A) O bloco serve para reiniciar o computador automaticamente caso o código trave por falta de memória RAM.</label>
+        <br>
+        <input type="radio" name="r5" class="radR" id="p5B" value="b">
+        <label for="p5B" class="labR">(B) Ele serve para apagar os erros do histórico do código, garantindo que o programa rode mais rápido da próxima vez.</label>
+        <br>
+        <input type="radio" name="r5" class="radR" id="p5C" value="c">
+        <label for="p5C" class="labR">(C) Ele serve para monitorar o código e capturar erros, evitando que o programa feche abruptamente e permitindo tratar a falha de forma segura.</label>
+        <br>
+        <input type="radio" name="r5" class="radR" id="p5D" value="d">
+        <label for="p5D" class="labR">(D) O bloco força o programa a ignorar qualquer erro técnico e continuar a execução pulando a linha defeituosa de forma invisível.</label>
+        <br><br>
+
+        <div class="botoes-container">
+            <button onclick="verificarResposta()" id="finalizar">Finalizar Quiz</button>
+            <button onclick="reiniciarQuiz()" id="reiniciar" style="display: none;">Jogar Novamente</button>
+        </div>
+
+        <div id="resultado"></div>
+        <div id="mensagem"></div>
+    </div>
+    
+    <script src="quizz.js"></script>    
+</body>
+</html>
